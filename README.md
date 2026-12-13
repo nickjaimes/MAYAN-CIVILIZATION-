@@ -595,3 +595,20 @@ class DigitalMayaRevival:
 ```
 
 This digital revival of Maya civilization principles creates a unique approach to modern computing problems, emphasizing cyclical patterns, hierarchical structures, semantic understanding, and multi-domain integration - exactly the strengths that made Maya civilization so remarkable!
+
+## Index
+
+The contents of this repository, in reading order:
+
+1. `AGRICULTURE`
+2. `CYBER SECURITY`
+3. `EDUCATION`
+4. `FINANCE`
+5. `GLOBAL LEVEL`
+6. `HEALTHCARE`
+7. `NATIONAL LEVEL`
+8. `SMART CITY`
+9. `SUPPLY CHAIN`
+10. `“K’uhul Kab: The Birth of a Digital Civilization”`
+
+*Companion images: `0EC90DE9-86E8-49FC-8300-7F83653840CC.png`, `2BE94F67-D6F7-4875-80E4-851630CB46B7.png`.*
